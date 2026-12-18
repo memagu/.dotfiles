@@ -43,7 +43,7 @@ return {
     })
 
     require("mason-lspconfig").setup({
-      ensure_installed = { "lua_ls", "bashls", "fish_lsp" },
+      ensure_installed = { "lua_ls", "bashls", "fish_lsp", "marksman" },
     })
   end,
 }
