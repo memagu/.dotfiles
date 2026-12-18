@@ -21,7 +21,10 @@ hl.window_rule({
 	match = { class = "^(hyprpolkitagent)$" },
 	float = true,
 	center = true,
-	size = { "10%", "10%" },
+	size = {
+		"monitor_w * 0.10",
+		"monitor_h * 0.10",
+	},
 	pin = true,
 	stay_focused = true,
 	dim_around = true,
@@ -32,7 +35,10 @@ hl.window_rule({
 	match = { class = "^(com.memagu.tuiapplet)$" },
 	float = true,
 	center = true,
-	size = { "55%", "55%" },
+	size = {
+		"monitor_w * 0.55",
+		"monitor_h * 0.55",
+	},
 	pin = true,
 	dim_around = true,
 })
