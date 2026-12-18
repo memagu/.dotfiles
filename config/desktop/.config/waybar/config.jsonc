@@ -161,6 +161,11 @@
         },
         "format": "{capacity:>3}% {icon}",
         "format-alt": "{time} {icon}",
+        "tooltip-format": "Battery: {capacity}%\nPower: {power:.1f} W\n{timeTo}",
+        "tooltip-format-discharging": "Battery: {capacity}%\nDraw: {power:.1f} W\n{timeTo}",
+        "tooltip-format-charging": "Battery: {capacity}%\nCharge: {power:.1f} W\n{timeTo}",
+        "tooltip-format-plugged": "Battery: {capacity}%\nPlugged in\n{power:.1f} W",
+        "tooltip-format-full": "Battery: {capacity}%\nFull",
         "format-icons": {
             "default": [
                 "󰂎",
