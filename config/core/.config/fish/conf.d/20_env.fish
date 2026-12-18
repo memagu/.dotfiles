@@ -5,7 +5,7 @@ else
     set -gx EDITOR nvim
 end
 
-# simple input method for GTK (basic compose/dead‑keys)
+# Simple input method for GTK (basic compose/dead-keys)
 set -gx GTK_IM_MODULE simple
 
 # Rust environment
